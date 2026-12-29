@@ -1,0 +1,203 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Lorem Ipsum Generator\n"
+"POT-Creation-Date: 2026-03-22 00:00+0000\n"
+"PO-Revision-Date: 2026-03-22 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: translate@azurecurve.co.uk\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e\n"
+"X-Poedit-SearchPath-0: azrcrv-lorem-ipsum-generator.php\n"
+
+msgid "To generate lorem ipsum text, set your options and click the generate button."
+msgstr ""
+
+msgid "Number of Words"
+msgstr ""
+
+msgid "Number of Paragraphs"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Lorem Ipsum Generator Settings"
+msgstr ""
+
+msgid "Lorem Ipsum Generator"
+msgstr ""
+
+msgid "Settings have been saved."
+msgstr ""
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+msgid "You do not have permissions to perform this action"
+msgstr ""
+
+msgid "Lorem Ipsum Options"
+msgstr ""
+
+msgid "Lorem Ipsum"
+msgstr ""
+
+msgid "Start with \"Lorem ipsum dolor sit amet\""
+msgstr ""
+
+msgid "Default Number of Words"
+msgstr ""
+
+msgid "Maximum Number of Words"
+msgstr ""
+
+msgid "Default Number of Paragraphs"
+msgstr ""
+
+msgid "Maximum Number of Paragraphs"
+msgstr ""
+
+msgid "Text Options"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Before Text"
+msgstr ""
+
+msgid "After Text"
+msgstr ""
+
+msgid "Labels"
+msgstr ""
+
+msgid "Word Count Label"
+msgstr ""
+
+msgid "Paragraph Count Label"
+msgstr ""
+
+msgid "Shortcode Usage"
+msgstr ""
+
+msgid "Other Plugins"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Lorem Ipsum Generator form cannot be displayed; an id must be provided."
+msgstr ""
+
+msgid "Lorem ipsum text could not be generated."
+msgstr ""
+
+msgid "There was an error processing your request. Wait a moment and try again."
+msgstr ""
+
+msgid "Lorem ipsum text generated successfully."
+msgstr ""
+
+msgid "Your lorem ipsum text"
+msgstr ""
+
+msgid "Your lorem ipsum paragraphs"
+msgstr ""
+
+msgid "Copy paragraph"
+msgstr ""
+
+msgid "Generate"
+msgstr ""
+
+msgid "%1$s was one of the first plugin developers to start developing for ClassicPress; all plugins are available from %2$s and are integrated with the %3$s plugin for fully integrated, no hassle, updates."
+msgstr ""
+
+msgid "Other plugins available from %s, which you are not using, are:"
+msgstr ""
+
+msgid "Support %s"
+msgstr ""
+
+msgid "You can help support the development of our free plugins by donating a small amount of money."
+msgstr ""
+
+msgid "Invalid settings request."
+msgstr ""
+
+msgid "Enter valid default and maximum counts. Limits are 5000 words and 100 paragraphs; paragraphs cannot exceed words."
+msgstr ""
+
+msgid "Invalid or duplicate Lorem Ipsum Generator form configuration."
+msgstr ""
+
+msgid "Lorem ipsum text could not be generated. Refresh the page and try again."
+msgstr ""
+
+msgid "Enter valid word and paragraph counts within the displayed limits. Paragraphs cannot exceed words."
+msgstr ""
+
+msgid "Copy all lorem ipsum text"
+msgstr ""
+
+msgid "Copied!"
+msgstr ""
+
+msgid "Copy failed. Select and copy the text manually."
+msgstr ""
+
+msgid "Instructions"
+msgstr ""
+
+msgid "Lorem Ipsum Generator Shortcode"
+msgstr ""
+
+msgid "Use the following shortcode to display the lorem ipsum generator on any page or post:"
+msgstr ""
+
+msgid "Attribute"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Required. A unique identifier for the form on the page."
+msgstr ""
+
+msgid "Default number of words to generate (overrides plugin setting)."
+msgstr ""
+
+msgid "Maximum number of words the user can generate (overrides plugin setting)."
+msgstr ""
+
+msgid "Default number of paragraphs to generate (overrides plugin setting)."
+msgstr ""
+
+msgid "Maximum number of paragraphs the user can generate (overrides plugin setting)."
+msgstr ""
+
+msgid "Whether to start with \"Lorem ipsum dolor sit amet\" (1 or 0)."
+msgstr ""
+
+msgid "Introductory text displayed above the form (overrides plugin setting)."
+msgstr ""
+
+msgid "Text displayed below the form (overrides plugin setting)."
+msgstr ""
+
+msgid "Label for the number of words field (overrides plugin setting)."
+msgstr ""
+
+msgid "Label for the number of paragraphs field (overrides plugin setting)."
+msgstr ""
+
+msgid "Example with attributes:"
+msgstr ""
